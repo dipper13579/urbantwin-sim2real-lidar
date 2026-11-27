@@ -1,7 +1,7 @@
 # UrbanTwin Sim2Real: final LUMPI and V2X submissions
 
 **Team:** dipper13579  
-**Author:** KuanLin Chen — Department of Industrial and Systems Engineering, Chung Yuan Christian University (中原大學工業與系統工程學系).
+**Code and challenge entry:** KuanLin Chen — Department of Industrial and Systems Engineering, Chung Yuan Christian University (中原大學工業與系統工程學系).
 
 **Challenge:** [UCF UrbanTwin Sim2Real LiDAR Challenge](https://urbanity-lab.github.io/bdc2026-urbantwin-sim2real/)
 
